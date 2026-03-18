@@ -1,0 +1,74 @@
+---
+const experiences = [
+  {
+    title: 'Redatora de Esportes e Especialista em SEO',
+    company: 'Site Moon BH',
+    period: 'Março 2026 - Presente',
+    description: 'Produção de conteúdo esportivo otimizado para SEO, aumentando visibilidade e engajamento.',
+  },
+  {
+    title: 'Redatora de Cultura e Música',
+    company: 'Revista Curió',
+    period: 'Outubro 2025 - Presente',
+    description: 'Criação de matérias sobre cultura e música, entrevistas e cobertura de eventos.',
+  },
+  {
+    title: 'Professora de Idiomas',
+    company: 'Wizard by Pearson',
+    period: 'Junho 2024 - Presente',
+    description: 'Ensino de inglês para alunos de diversas idades, com foco em comunicação prática.',
+  },
+  {
+    title: 'Estagiária de Assessoria e Social Media',
+    company: 'Sala de Ideias Soluções em Comunicação LTDA',
+    period: 'Maio 2023 - Julho 2024',
+    description: 'Gestão de redes sociais e assessoria de imprensa, com destaque para a gestão do Festival de Inverno de Ouro Preto 2023.',
+  },
+  {
+    title: 'Estagiária de Assessoria de Imprensa Institucional',
+    company: 'Prefeitura Municipal de Mariana',
+    period: 'Dezembro 2021 - Maio 2023',
+    description: 'Produção de releases, atendimento à imprensa e organização de eventos institucionais.',
+  },
+  {
+    title: 'Produtora e Apresentadora',
+    company: 'Programa Plot-Twist na Rádio Plural',
+    period: 'Maio 2021 - Março 2023',
+    description: 'Criação de roteiros, produção e apresentação do programa de rádio sobre cultura pop.',
+  },
+];
+---
+
+<section id="experiencia" class="section-padding reveal">
+  <div class="container-narrow">
+    <h2 class="section-title">Experiência</h2>
+    <p class="section-subtitle">
+      Minha trajetória profissional, combinando jornalismo, assessoria, produção de conteúdo e ensino.
+    </p>
+    <div class="relative">
+      {/* Vertical timeline line */}
+      <div class="absolute left-8 md:left-1/2 transform md:-translate-x-1/2 w-0.5 h-full bg-navy/10"></div>
+      {experiences.map((exp, idx) => {
+        const isEven = idx % 2 === 0;
+        return (
+          <div class={`relative flex ${isEven ? 'md:flex-row' : 'md:flex-row-reverse'} mb-12 last:mb-0`}>
+            {/* Timeline dot */}
+            <div class="absolute left-8 md:left-1/2 transform md:-translate-x-1/2 w-4 h-4 rounded-full bg-gold z-10"></div>
+            {/* Content card */}
+            <div class={`ml-16 md:ml-0 md:w-5/12 ${isEven ? 'md:pr-12 md:text-right' : 'md:pl-12'}`}>
+              <div class="bg-white rounded-xl p-6 shadow-lg border border-navy/10 hover:shadow-xl transition-shadow duration-300">
+                <div class="flex items-center gap-2 mb-2">
+                  <span class="w-3 h-3 bg-gold rounded-full"></span>
+                  <span class="text-sm font-semibold text-gold">{exp.period}</span>
+                </div>
+                <h3 class="text-xl font-serif font-bold mb-2">{exp.title}</h3>
+                <p class="text-lg font-medium text-navy/80 mb-3">{exp.company}</p>
+                <p class="text-navy/70">{exp.description}</p>
+              </div>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  </div>
+</section>

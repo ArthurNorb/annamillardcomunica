@@ -1,0 +1,90 @@
+---
+const portfolioItems = [
+  {
+    title: 'Artigo: O impacto do storytelling no jornalismo digital',
+    category: 'Artigo',
+    image: '/placeholder-article1.jpg',
+    link: '#',
+  },
+  {
+    title: 'Cobertura: Festival de Inverno de Ouro Preto 2023',
+    category: 'Fotografia',
+    image: '/placeholder-photo1.jpg',
+    link: '#',
+  },
+  {
+    title: 'Podcast: Plot-Twist - Episódio sobre cultura pop',
+    category: 'Áudio',
+    image: '/placeholder-audio1.jpg',
+    link: '#',
+  },
+  {
+    title: 'Reportagem: A cena musical independente de BH',
+    category: 'Reportagem',
+    image: '/placeholder-article2.jpg',
+    link: '#',
+  },
+  {
+    title: 'Campanha: Assessoria de imprensa para prefeitura',
+    category: 'Assessoria',
+    image: '/placeholder-campaign1.jpg',
+    link: '#',
+  },
+  {
+    title: 'SEO: Análise de tráfego para site esportivo',
+    category: 'SEO',
+    image: '/placeholder-seo1.jpg',
+    link: '#',
+  },
+];
+---
+
+<section id="portfolio" class="section-padding reveal">
+  <div class="container-wide">
+    <h2 class="section-title">Portfólio</h2>
+    <p class="section-subtitle">
+      Seleção de trabalhos que representam minha atuação em diferentes frentes do jornalismo e comunicação.
+    </p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      {portfolioItems.map(item => (
+        <a
+          href={item.link}
+          class="group block bg-white rounded-2xl overflow-hidden shadow-lg border border-navy/10 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2"
+        >
+          <div class="aspect-video bg-navy/10 relative overflow-hidden">
+            {/* Placeholder image */}
+            <div class="w-full h-full flex items-center justify-center text-navy/30">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-20 h-20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <div class="absolute top-4 left-4">
+              <span class="px-3 py-1 bg-gold text-navy text-xs font-bold rounded-full">
+                {item.category}
+              </span>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-serif font-bold mb-3 group-hover:text-gold transition-colors duration-300">
+              {item.title}
+            </h3>
+            <p class="text-navy/70 mb-4">
+              Clique para ver mais detalhes sobre este projeto.
+            </p>
+            <span class="inline-flex items-center text-gold font-medium group-hover:gap-2 transition-all duration-300">
+              Ver mais
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1 group-hover:ml-2 transition-all duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </span>
+          </div>
+        </a>
+      ))}
+    </div>
+    <div class="text-center mt-12">
+      <a href="https://linkedin.com/in/annamillard" target="_blank" class="btn-primary">
+        Ver mais trabalhos no LinkedIn
+      </a>
+    </div>
+  </div>
+</section>

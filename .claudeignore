@@ -1,0 +1,24 @@
+# Dependências
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build e Cache do Astro
+dist/
+.astro/
+.vercel/
+.netlify/
+
+# Arquivos de ambiente
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
