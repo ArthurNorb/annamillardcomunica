@@ -1,84 +1,200 @@
 ---
+// src/components/Skills.astro
+
 const skillCategories = [
   {
-    category: 'Redação & Copywriting',
+    category: "Redação & Copywriting",
+    icon: "M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z",
     skills: [
-      { name: 'SEO', level: 90 },
-      { name: 'Textos para Web', level: 95 },
-      { name: 'Social Media', level: 85 },
-      { name: 'Roteiro para Podcast', level: 80 },
+      { name: "SEO", level: 90 },
+      { name: "Textos para Web", level: 95 },
+      { name: "Social Media", level: 85 },
+      { name: "Roteiro (Podcast)", level: 80 },
     ],
   },
   {
-    category: 'Assessoria & Gestão',
+    category: "Assessoria & Gestão",
+    icon: "M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z",
     skills: [
-      { name: 'Assessoria de Imprensa', level: 88 },
-      { name: 'Comunicação Institucional', level: 85 },
-      { name: 'Gestão de Redes Sociais', level: 90 },
-      { name: 'Planejamento de Conteúdo', level: 87 },
+      { name: "Assessoria de Imprensa", level: 88 },
+      { name: "Comunicação Institucional", level: 85 },
+      { name: "Gestão (Meta Business)", level: 90 },
+      { name: "Planejamento de Pautas", level: 87 },
     ],
   },
   {
-    category: 'Produção Audiovisual',
+    category: "Produção Audiovisual",
+    icon: "M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z",
     skills: [
-      { name: 'Fotografia', level: 75 },
-      { name: 'Edição de Áudio', level: 80 },
-      { name: 'Locução', level: 85 },
-      { name: 'Cobertura de Eventos', level: 90 },
+      { name: "Fotografia", level: 75 },
+      { name: "Edição de Áudio", level: 80 },
+      { name: "Locução", level: 85 },
+      { name: "Cobertura In Loco", level: 90 },
     ],
   },
   {
-    category: 'Idiomas',
+    category: "Idiomas",
+    icon: "M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129",
     skills: [
-      { name: 'Inglês (C1)', level: 95 },
-      { name: 'Português (Nativo)', level: 100 },
-      { name: 'Espanhol (Básico)', level: 40 },
+      { name: "Inglês (C1)", level: 95 },
+      { name: "Português (Nativo)", level: 100 },
+      { name: "Espanhol (Básico)", level: 40 },
     ],
   },
 ];
+
+const softSkills = [
+  "Storytelling",
+  "Comunicação Interpessoal",
+  "Criatividade",
+  "Trabalho em Equipe",
+  "Dinâmicas de Ensino",
+  "Pensamento Estratégico",
+  "Storytelling",
+  "Comunicação Interpessoal",
+  "Criatividade", // Repetidos para efeito visual do loop
+];
 ---
 
-<section id="habilidades" class="section-padding bg-cream-light reveal">
-  <div class="container-wide">
-    <h2 class="section-title">Habilidades</h2>
-    <p class="section-subtitle">
-      Conjunto de competências desenvolvidas ao longo da minha trajetória acadêmica e profissional.
-    </p>
-    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-      {skillCategories.map(cat => (
-        <div class="bg-white rounded-2xl p-6 shadow-md border border-navy/10 hover:shadow-lg transition-shadow duration-300">
-          <h3 class="text-xl font-serif font-bold mb-6 text-navy border-b border-navy/10 pb-3">
-            {cat.category}
-          </h3>
-          <ul class="space-y-5">
-            {cat.skills.map(skill => (
-              <li>
-                <div class="flex justify-between mb-1">
-                  <span class="font-medium">{skill.name}</span>
-                  <span class="text-sm text-navy/70">{skill.level}%</span>
-                </div>
-                <div class="h-2 bg-navy/10 rounded-full overflow-hidden">
-                  <div
-                    class="h-full bg-gold rounded-full transition-all duration-700 ease-out"
-                    style={{ width: `${skill.level}%` }}
-                  ></div>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
+<section
+  id="habilidades"
+  class="py-24 md:py-32 bg-cream border-t border-navy/10 overflow-hidden"
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div
+      class="mb-16 md:mb-24 flex flex-col items-center text-center animate-fade-in-up"
+    >
+      <h2
+        class="text-sm font-bold tracking-[0.3em] text-gold uppercase mb-4 flex items-center justify-center gap-4"
+      >
+        <span class="w-8 h-[2px] bg-gold"></span>
+        Caixa de Ferramentas
+        <span class="w-8 h-[2px] bg-gold"></span>
+      </h2>
+      <h3
+        class="text-5xl md:text-6xl font-serif font-black text-navy leading-none mb-6"
+      >
+        Ficha <span class="italic font-light">Técnica</span>
+      </h3>
+      <p class="text-navy/70 text-lg max-w-2xl mx-auto">
+        As competências afiadas que garantem a entrega de conteúdo de alto
+        impacto e narrativas bem construídas.
+      </p>
     </div>
-    {/* Additional soft skills tags */}
-    <div class="mt-16">
-      <h3 class="text-2xl font-serif font-bold mb-8 text-center">Outras Competências</h3>
-      <div class="flex flex-wrap justify-center gap-4">
-        {['Storytelling', 'Trabalho em Equipe', 'Criatividade', 'Adaptabilidade', 'Organização', 'Pensamento Crítico'].map(skill => (
-          <span class="px-5 py-2 bg-navy text-cream rounded-full font-medium hover:bg-navy-dark transition-colors duration-300">
-            {skill}
-          </span>
-        ))}
+
+    <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+      {
+        skillCategories.map((cat, idx) => (
+          <div
+            class="bg-white border-2 border-navy p-6 md:p-8 shadow-[8px_8px_0px_rgba(27,31,59,0.05)] hover:shadow-[8px_8px_0px_#1B1F3B] hover:-translate-y-1 hover:-translate-x-1 transition-all duration-300 animate-fade-in-up group"
+            style={`animation-delay: ${idx * 150}ms;`}
+          >
+            <div class="flex items-center gap-4 mb-8 border-b-2 border-navy/10 pb-4">
+              <div class="w-12 h-12 bg-navy text-gold flex items-center justify-center border-2 border-navy group-hover:bg-gold group-hover:text-navy transition-colors">
+                <svg
+                  class="w-6 h-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="square"
+                    stroke-linejoin="miter"
+                    stroke-width="2"
+                    d={cat.icon}
+                  />
+                </svg>
+              </div>
+              <h3 class="text-2xl font-serif font-bold text-navy">
+                {cat.category}
+              </h3>
+            </div>
+
+            <ul class="space-y-6">
+              {cat.skills.map((skill) => (
+                <li>
+                  <div class="flex justify-between items-end mb-2">
+                    <span class="font-bold text-navy tracking-wide uppercase text-sm">
+                      {skill.name}
+                    </span>
+                    <span class="text-xs font-bold text-navy/50 font-mono">
+                      {skill.level}%
+                    </span>
+                  </div>
+                  <div class="h-3 w-full border-2 border-navy bg-cream relative overflow-hidden">
+                    <div
+                      class="h-full bg-gold absolute top-0 left-0 transition-all duration-1000 ease-out border-r-2 border-navy"
+                      style={{ width: `${skill.level}%` }}
+                    />
+                    <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiPjxyZWN0IHdpZHRoPSIxIiBoZWlnaHQ9IjgiIGZpbGw9InJnYmEoMjcsMzEsNTksMC4yKSIvPjwvc3ZnPg==')] opacity-30 mix-blend-multiply pointer-events-none" />
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+
+  <div
+    class="mt-24 border-y-4 border-navy bg-gold py-6 flex overflow-hidden relative rotate-1 scale-105 transform origin-center shadow-xl"
+  >
+    <div class="animate-marquee flex w-max">
+      <div class="flex items-center gap-8 px-4">
+        {
+          softSkills.map((skill) => (
+            <div class="flex items-center gap-8">
+              <span class="text-2xl md:text-3xl font-serif font-black text-navy uppercase tracking-widest">
+                {skill}
+              </span>
+              <svg
+                class="w-6 h-6 text-navy"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path d="M12 0l2.2 8.8L23 11l-8.8 2.2L12 22l-2.2-8.8L1 11l8.8-2.2z" />
+              </svg>
+            </div>
+          ))
+        }
+      </div>
+
+      <div class="flex items-center gap-8 px-4">
+        {
+          softSkills.map((skill) => (
+            <div class="flex items-center gap-8">
+              <span class="text-2xl md:text-3xl font-serif font-black text-navy uppercase tracking-widest">
+                {skill}
+              </span>
+              <svg
+                class="w-6 h-6 text-navy"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path d="M12 0l2.2 8.8L23 11l-8.8 2.2L12 22l-2.2-8.8L1 11l8.8-2.2z" />
+              </svg>
+            </div>
+          ))
+        }
       </div>
     </div>
   </div>
 </section>
+
+<style>
+  /* Animação do Letreiro Infinito Corrigida */
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      /* Arrasta exatamente a metade da largura total da caixa */
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-marquee {
+    animation: marquee 25s linear infinite;
+  }
+</style>

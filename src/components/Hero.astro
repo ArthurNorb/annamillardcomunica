@@ -1,39 +1,159 @@
 ---
+// src/components/Hero.astro
 ---
 
-<section class="section-padding pt-24 md:pt-32 reveal shape-arch">
-  <div class="container-narrow text-center">
-    <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif font-bold mb-6 animate-fade-in">
-      Anna <span class="text-gold">Millard</span>
-    </h1>
-    <p class="text-2xl md:text-3xl text-navy/80 mb-8 animate-slide-up animation-delay-200">
-      Jornalista | Assessora | Social Media
-    </p>
-    <p class="text-lg md:text-xl text-navy/70 max-w-2xl mx-auto mb-12 animate-slide-up animation-delay-400">
-      Jornalista apaixonada por contar histórias em múltiplos formatos. Especialista em redação para Web (SEO), produção de podcasts e planejamento de redes sociais.
-    </p>
-    <div class="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up animation-delay-600">
-      <a href="#contato" class="btn-primary">
-        Entre em Contato
-      </a>
-      <a href="/cv.pdf" class="btn-secondary" download>
-        Baixar CV
-      </a>
+<section
+  class="relative min-h-[90vh] flex items-center pt-24 pb-12 overflow-hidden bg-cream"
+  id="sobre"
+>
+  <div
+    class="absolute top-0 right-0 w-1/2 h-full bg-gold/5 rounded-bl-[200px] pointer-events-none"
+  >
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div class="max-w-2xl">
+        <div class="animate-fade-in-up" style="animation-delay: 100ms;">
+          <span
+            class="inline-flex items-center gap-2 text-gold font-bold tracking-widest uppercase text-sm mb-4"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 0l2.2 8.8L23 11l-8.8 2.2L12 22l-2.2-8.8L1 11l8.8-2.2z"
+              ></path>
+            </svg>
+            Portfólio Profissional
+          </span>
+        </div>
+
+        <h1
+          class="text-6xl sm:text-7xl lg:text-8xl font-serif font-black text-navy leading-[1.05] mb-6 animate-fade-in-up"
+          style="animation-delay: 200ms;"
+        >
+          Anna <br />
+          <span class="text-gold italic pr-4">Millard</span>
+        </h1>
+
+        <h2
+          class="text-2xl md:text-3xl text-navy/80 font-medium mb-8 border-l-4 border-gold pl-4 animate-fade-in-up"
+          style="animation-delay: 300ms;"
+        >
+          Jornalista, Assessora <br class="hidden sm:block" />& Social Media
+        </h2>
+
+        <p
+          class="text-lg md:text-xl text-navy/70 leading-relaxed mb-10 animate-fade-in-up"
+          style="animation-delay: 400ms;"
+        >
+          Apaixonada por contar histórias em múltiplos formatos. Especialista em
+          redação para Web (SEO), produção de podcasts e planejamento criativo
+          de redes sociais.
+        </p>
+
+        <div
+          class="flex flex-col sm:flex-row gap-6 animate-fade-in-up"
+          style="animation-delay: 500ms;"
+        >
+          <a
+            href="#contato"
+            class="px-8 py-4 bg-navy text-cream text-center text-sm font-bold uppercase tracking-widest border-2 border-navy hover:bg-gold hover:border-gold hover:text-navy transition-all duration-300 shadow-[6px_6px_0px_#CBA135] hover:shadow-[2px_2px_0px_#1B1F3B] hover:translate-y-[4px] hover:translate-x-[4px]"
+          >
+            Vamos Conversar
+          </a>
+          <a
+            href="/Curriculo_AnnaMillard_Jornalista.pdf"
+            target="_blank"
+            class="px-8 py-4 bg-transparent text-navy text-center text-sm font-bold uppercase tracking-widest border-2 border-navy hover:bg-navy hover:text-cream transition-all duration-300 shadow-[6px_6px_0px_rgba(27,31,59,0.1)] hover:shadow-[2px_2px_0px_rgba(27,31,59,0.1)] hover:translate-y-[4px] hover:translate-x-[4px] flex justify-center items-center gap-2"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="square"
+                stroke-linejoin="miter"
+                stroke-width="2"
+                d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+              ></path>
+            </svg>
+            Baixar CV
+          </a>
+        </div>
+      </div>
+
+      <div
+        class="relative lg:ml-auto w-full max-w-md mx-auto lg:mx-0 animate-fade-in-up"
+        style="animation-delay: 600ms;"
+      >
+        <div
+          class="absolute -top-12 -right-12 w-40 h-40 text-gold opacity-50 animate-[spin_30s_linear_infinite]"
+        >
+          <svg
+            viewBox="0 0 100 100"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1"
+          >
+            <path
+              d="M50 0 L50 100 M0 50 L100 50 M15 15 L85 85 M15 85 L85 15 M25 5 L75 95 M5 25 L95 75 M5 75 L95 25 M25 95 L75 5"
+            ></path>
+          </svg>
+        </div>
+
+        <div
+          class="relative z-10 aspect-[3/4] w-full rounded-t-full border-4 border-navy bg-cream overflow-hidden shadow-[15px_15px_0px_#CBA135] group"
+        >
+          <div
+            class="absolute inset-0 flex flex-col items-center justify-center p-8 text-center bg-navy/5"
+          >
+            <svg
+              class="w-20 h-20 text-navy/20 mb-4"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 0l2.2 8.8L23 11l-8.8 2.2L12 22l-2.2-8.8L1 11l8.8-2.2z"
+              ></path>
+            </svg>
+            <p class="text-navy/40 font-serif italic text-lg">
+              Espaço para uma<br />bela fotografia.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="absolute -bottom-6 -left-6 bg-navy text-cream p-6 rounded-full w-32 h-32 flex flex-col items-center justify-center border-4 border-cream shadow-xl z-20"
+        >
+          <span class="text-3xl font-serif font-bold text-gold">4+</span>
+          <span
+            class="text-xs font-bold uppercase tracking-wider text-center mt-1"
+            >Anos de<br />Experiência</span
+          >
+        </div>
+      </div>
     </div>
   </div>
-  <!-- Decorative elements -->
-  <div class="absolute top-20 left-10 w-20 h-20 border border-navy/10 rounded-full hidden lg:block"></div>
-  <div class="absolute bottom-40 right-10 w-12 h-12 border border-gold/30 rounded-full hidden lg:block"></div>
 </section>
 
 <style>
-  .animation-delay-200 {
-    animation-delay: 200ms;
+  /* Animações base que funcionam sem precisar mexer no tailwind.config */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
-  .animation-delay-400 {
-    animation-delay: 400ms;
-  }
-  .animation-delay-600 {
-    animation-delay: 600ms;
+
+  .animate-fade-in-up {
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 </style>
