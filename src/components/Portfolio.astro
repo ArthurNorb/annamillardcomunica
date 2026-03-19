@@ -8,8 +8,8 @@ const portfolioItems = [
     client: "Ouro Preto 2023",
     description:
       "Gestão integral e cobertura em tempo real do evento cultural, impulsionando o engajamento.",
-    image: "/placeholder-festival.jpg",
-    link: "#",
+    image: "/image.png",
+    link: "https://www.instagram.com/festivaldeinvernoop2023",
   },
   {
     title: "Matérias Oficiais e Diário Oficial",
@@ -17,8 +17,8 @@ const portfolioItems = [
     client: "Prefeitura de Mariana",
     description:
       "Redação de comunicados e matérias informativas assegurando a transparência das ações do município.",
-    image: "/placeholder-mariana.jpg",
-    link: "#",
+    image: "/0334d54252dde98532e0299b75417ada4b92bd33.jpg",
+    link: "https://www.mariana.mg.gov.br/pesquisa?q=anna+millard",
   },
   {
     title: "Podcast Plot-Twist",
@@ -26,8 +26,8 @@ const portfolioItems = [
     client: "Rádio Plural",
     description:
       "Criação de roteiros, locução e edição de áudio para programas ao vivo sobre cultura pop.",
-    image: "/placeholder-podcast.jpg",
-    link: "#",
+    image: "/Screenshot 2026-03-18 223214.png",
+    link: "https://open.spotify.com/episode/37XwVqQvo47ElIJV4S0J2A PODCAST",
   },
   {
     title: "Cobertura Fotográfica de Eventos",
@@ -35,8 +35,8 @@ const portfolioItems = [
     client: "Prefeitura de Mariana",
     description:
       "Registro visual in loco de campanhas e ações de serviço público para o arquivo da cidade.",
-    image: "/placeholder-foto.jpg",
-    link: "#",
+    image: "/7b2161b161f8392d23dd155d315cd423ab833ef4.jpg",
+    link: "https://www.mariana.mg.gov.br/pesquisa?q=anna+millard",
   },
   {
     title: "Cobertura Esportiva Otimizada",
@@ -44,8 +44,8 @@ const portfolioItems = [
     client: "Site Moon BH",
     description:
       "Artigos ágeis sobre o universo desportivo com aplicação de técnicas avançadas de SEO.",
-    image: "/placeholder-esporte.jpg",
-    link: "#",
+    image: "/515503444_1388854563246259_7984367211630800017_n.png",
+    link: "https://moonbh.com.br/author/annabeatriz/",
   },
   {
     title: "Resenhas e Debates Culturais",
@@ -53,8 +53,8 @@ const portfolioItems = [
     client: "Revista Curió",
     description:
       "Reportagens aprofundadas destacando lançamentos e personalidades do cenário artístico.",
-    image: "/placeholder-cultura.jpg",
-    link: "#",
+    image: "/04ce36_a11a4a5947a640eda90dd293d671f761~mv2.webp",
+    link: "https://www.revistacurio.com/post/no-caminho-da-arte-efe-godoy-%C3%A9-andarilha-e-sua-trajet%C3%B3ria-transpassa-as-mais-diversas-formas-de-exp",
   },
 ];
 ---
@@ -105,24 +105,14 @@ const portfolioItems = [
                  hover:-translate-y-2 hover:-translate-x-2 /* Levanta suavemente */
                  active:shadow-[4px_4px_0px_#1B1F3B] active:translate-x-active active:translate-y-active /* Efeito de clique */"
             style={`animation-delay: ${idx * 100}ms;`}
+            target="_blank"
           >
-            <div class="aspect-[4/3] bg-navy/5 relative overflow-hidden border-b-2 border-navy">
-              <div class="w-full h-full flex flex-col items-center justify-center text-navy/20 bg-cream grayscale group-hover:grayscale-0 transition-all duration-700 transform group-hover:scale-105">
-                <svg
-                  class="w-16 h-16 mb-2"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    stroke-linecap="square"
-                    stroke-linejoin="miter"
-                    stroke-width="1.5"
-                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
-                  />
-                </svg>
-                <span class="font-serif text-sm italic">Imagem do Projeto</span>
-              </div>
+            <div class="aspect-[4/3] bg-navy/5 relative overflow-hidden border-b-2 border-navy bg-cream">
+              <img
+                src={item.image}
+                alt={`Capa do projeto: ${item.title}`}
+                class="w-full h-full object-cover transition-all duration-700 transform group-hover:scale-105"
+              />
 
               <div class="absolute top-4 left-4">
                 <span class="px-3 py-1 bg-navy text-gold text-xs font-bold uppercase tracking-widest border border-gold shadow-[3px_3px_0px_#CBA135]">
